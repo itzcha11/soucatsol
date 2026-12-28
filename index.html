@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who is Sou? The stray kitten who moved in with Soja's mayor</title>
+  <meta name="description" content="An unofficial community site about Sou-kun, the stray kitten adopted by the mayor of Soja City, Japan.">
+  <meta name="theme-color" content="#24202a">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,750&family=Figtree:wght@400;500;700&family=Zen+Maru+Gothic:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="brand" href="#who"><img src="assets/logo-96.png" alt="" width="40" height="40">Sou</a>
+    <nav aria-label="Sections">
+      <a href="#videos">Videos</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#news">News</a>
+      <a href="#buy">How to buy</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="who" aria-labelledby="who-title">
+      <div>
+        <h1 id="who-title">Who is Sou?</h1>
+        <p class="jp" lang="ja">そうくん</p>
+        <p class="lede">The most viral cat in Japan right now, and personal secretary to the mayor of Soja City. He started as a stray kitten in a box in a Kurashiki parking lot. Mayor Soichi Kataoka went looking for someone to adopt him, then kept him.</p>
+        <p class="views"><strong data-total-views>149.7M</strong> views across the mayor's four posts about him
+          <small class="status" data-status>(saved 28 Dec)</small></p>
+        <div class="actions">
+          <a class="btn" href="#videos">Watch Sou</a>
+          <a class="btn ghost" href="#buy">How to buy the token</a>
+        </div>
+      </div>
+
+      <figure class="portrait">
+        <div class="coin">
+          <img src="assets/sou-coin.png" width="640" height="640" alt="SOU token artwork: a fluffy seal-point cat with blue eyes on a gold coin">
+          <svg viewBox="0 0 640 640" aria-hidden="true">
+            <radialGradient id="sclera"><stop offset=".55" stop-color="#a9bfd0"/><stop offset="1" stop-color="#4d6072"/></radialGradient>
+            <radialGradient id="iris"><stop offset=".3" stop-color="#cfe2ef"/><stop offset=".75" stop-color="#8aaac3"/><stop offset="1" stop-color="#55718a"/></radialGradient>
+            <clipPath id="clipL"><ellipse cx="256.7" cy="298.3" rx="22.5" ry="17"/></clipPath>
+            <g class="eye" clip-path="url(#clipL)">
+              <ellipse cx="256.7" cy="298.3" rx="22.5" ry="17" fill="url(#sclera)"/>
+              <g class="look" data-x="7" data-y="4">
+                <circle cx="256.7" cy="298.3" r="17" fill="url(#iris)"/>
+                <ellipse cx="256.7" cy="298.3" rx="7" ry="11" fill="#0d0b10"/>
+              </g>
+              <ellipse cx="256.7" cy="281.3" rx="25.5" ry="9" fill="#120e12" opacity=".55"/>
+              <ellipse cx="249.7" cy="290.3" rx="4.5" ry="3" fill="#fff" opacity=".92"/>
+            </g>
+            <clipPath id="clipR"><ellipse cx="381.7" cy="299" rx="21.5" ry="16.5"/></clipPath>
+            <g class="eye" clip-path="url(#clipR)">
+              <ellipse cx="381.7" cy="299" rx="21.5" ry="16.5" fill="url(#sclera)"/>
+              <g class="look" data-x="7" data-y="4">
+                <circle cx="381.7" cy="299" r="17" fill="url(#iris)"/>
+                <ellipse cx="381.7" cy="299" rx="7" ry="11" fill="#0d0b10"/>
+              </g>
+              <ellipse cx="381.7" cy="282.5" rx="24.5" ry="9" fill="#120e12" opacity=".55"/>
+              <ellipse cx="374.7" cy="291" rx="4.5" ry="3" fill="#fff" opacity=".92"/>
+            </g>
+          </svg>
+        </div>
+      </figure>
+
+      <div class="ca">
+        <span>Contract address</span>
+        <code data-ca>HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump</code>
+        <button type="button" class="copy" data-copy>Copy</button>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div data-ticker></div></div>
+
+    <section class="wrap" id="videos" aria-labelledby="videos-title">
+      <h2 id="videos-title"><span data-total-views>149.7M</span> views and climbing</h2>
+      <p class="intro">Viral SOU posts from <a href="https://x.com/souichikataoka" target="_blank" rel="noopener">@souichikataoka</a> on X <small>(always refreshing)</small></p>
+      <ol class="reel" data-posts></ol>
+    </section>
+
+    <section class="wrap" id="timeline" aria-labelledby="timeline-title">
+      <h2 id="timeline-title">From a box to a home</h2>
+      <div class="filters" role="group" aria-label="Filter the timeline">
+        <button type="button" data-filter="all" aria-pressed="true">Everything</button>
+        <button type="button" data-filter="post" aria-pressed="false">Mayor's posts</button>
+        <button type="button" data-filter="press" aria-pressed="false">In the news</button>
+      </div>
+      <ol class="trail" data-timeline></ol>
+    </section>
+
+    <section class="wrap" id="news" aria-labelledby="news-title">
+      <h2 id="news-title">Published about Sou</h2>
+      <ul class="news" data-news></ul>
+    </section>
+
+    <section class="wrap buy" id="buy" aria-labelledby="buy-title">
+      <div class="buy-panel">
+        <div class="buy-cat" data-buycat></div>
+        <div class="buy-intro">
+          <h2 id="buy-title">How to buy SOU</h2>
+          <p class="intro">A community meme token on Solana. It is not the mayor's token.</p>
+          <div class="actions">
+            <a class="btn" data-jup href="https://jup.ag" target="_blank" rel="noopener">Swap on Jupiter</a>
+            <a class="btn ghost" data-pump href="https://pump.fun" target="_blank" rel="noopener">Open pump.fun</a>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><h3>Get a wallet</h3><p>Install <a href="https://phantom.com" target="_blank" rel="noopener">Phantom</a> and keep your recovery phrase private.</p></li>
+          <li><h3>Add SOL</h3><p>Buy SOL on an exchange and send it to your wallet.</p></li>
+          <li><h3>Paste the address</h3><p>Check every character, because copycat tokens are common. <button type="button" class="link" data-copy>Copy address</button></p></li>
+          <li><h3>Swap for SOU</h3><p>Choose your amount and confirm in your wallet.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="den">
+    <span class="moon" aria-hidden="true"></span>
+    <div class="paws" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="sleeper" data-sleeper></div>
+    <button type="button" class="yarn" data-yarn aria-label="Roll the yarn ball"><span></span></button>
+    <div class="watcher" data-watcher></div>
+  </footer>
+
+  <div class="buddy" data-buddy></div>
+  <div class="toast" role="status" data-toast></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/cat.js" defer></script>
+  <script src="js/stats.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
